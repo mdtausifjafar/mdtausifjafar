@@ -1,18 +1,19 @@
-<h1 align="center">Hi, I'm Md. Tausif Jafar 👋</h1>
+<h1 align="center">Hi, I'm Md. Tausif Jafar ✨</h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" alt="Typing SVG" />
 </p>
 
 <h3 align="center">
-  <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mdtausifjafar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff"/></a>
+  <a href="mailto:mdtausifjafar@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/Email-D14836?style=for-the-badge&logo=mail&logoColor=fff"/></a>
+  <a href="https://mdtausifjafar.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/Website-6A0DAD?style=for-the-badge&logo=globe&logoColor=fff"/></a>
 </h3>
 
 ---
 
 
-## 🚀 About Me:
+## 📝 About Me
 
 - EEE graduate who transitioned into AI/ML, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems
 - Building projects across machine learning, deep learning, computer vision, and AI agents, covering the full pipeline from data to deployment
@@ -20,7 +21,7 @@
 - Always exploring new techniques and tools, interested in combining electrical engineering with AI to build something innovative
 
 
-## 💻 Tech Stack:
+## 🧩 Tech Stack
 
 **Languages**
 
@@ -43,18 +44,19 @@
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
 
 
-## 📊 GitHub Stats:
+## 📊 GitHub Stats
 
 ![](https://github-readme-stats.shion.dev/api?username=mdtausifjafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=mdtausifjafar&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdtausifjafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 
-## 📫 Let's Connect:
+## 📫 Let's Connect
 
 I'm always up for a conversation on building intelligent systems that bridge hardware with AI to make a real impact on the world and make life easier and more advanced. If you're working on something interesting in this space, or just want to talk ideas, feel free to reach out; I'd love to connect and collaborate.
 
-<p align="left">
-  <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:mdtausifjafar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"/></a>
-</p>
+<h3 align="left">
+  <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff"/></a>
+  <a href="mailto:mdtausifjafar@gmail.com"><img src="https://custom-icon-badges.demolab.com/badge/Email-D14836?style=for-the-badge&logo=mail&logoColor=fff"/></a>
+  <a href="https://mdtausifjafar.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/Website-6A0DAD?style=for-the-badge&logo=globe&logoColor=fff"/></a>
+</h3>
