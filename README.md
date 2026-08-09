@@ -1,7 +1,11 @@
 <h1 align="center">Hi, I'm Md. Tausif Jafar ✨</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" alt="Typing SVG" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" />
+    <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" alt="Typing SVG" />
+  </picture>
 </p>
 
 <h3 align="center">
@@ -16,7 +20,7 @@
 
 ## 📝 About Me
 
-- EEE graduate who transitioned into AI/ML, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems.
+- EEE graduate who transitioned into AI, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems.
 - Building projects across machine learning, deep learning, computer vision, and AI agents, covering the full pipeline from data to deployment.
 - Currently working as a Tech Support (AI & Prompt Engineer), designing and refining AI prompts and building tools that connect AI with IoT.
 - Always exploring new techniques and tools, interested in combining electrical engineering with AI to build something innovative.
