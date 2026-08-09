@@ -10,15 +10,16 @@
   <a href="https://mdtausifjafar.vercel.app/"><img src="https://custom-icon-badges.demolab.com/badge/Website-6A0DAD?style=for-the-badge&logo=globe&logoColor=fff"/></a>
 </h3>
 
+
 ---
 
 
 ## 📝 About Me
 
-- EEE graduate who transitioned into AI/ML, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems
-- Building projects across machine learning, deep learning, computer vision, and AI agents, covering the full pipeline from data to deployment
-- Currently working as a Tech Support (AI & Prompt Engineer), designing and refining AI prompts and building tools that connect AI with IoT
-- Always exploring new techniques and tools, interested in combining electrical engineering with AI to build something innovative
+- EEE graduate who transitioned into AI/ML, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems.
+- Building projects across machine learning, deep learning, computer vision, and AI agents, covering the full pipeline from data to deployment.
+- Currently working as a Tech Support (AI & Prompt Engineer), designing and refining AI prompts and building tools that connect AI with IoT.
+- Always exploring new techniques and tools, interested in combining electrical engineering with AI to build something innovative.
 
 
 ## 🧩 Tech Stack
@@ -46,14 +47,13 @@
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.shion.dev/api?username=mdtausifjafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=mdtausifjafar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=mdtausifjafar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+![GitHub Stats Card](https://ghstats.dev/api/card?username=mdtausifjafar&border_radius=0&hide=hours%2Ctrend%2Cavg%2Cactive_day%2Crepos%2Cweek%2Cfollowers)<br/>
+![Top Languages](https://ghstats.dev/api/langs?username=mdtausifjafar&layout=vertical_list)
 
 
 ## 📫 Let's Connect
 
-I'm always up for a conversation on building intelligent systems that bridge hardware with AI to make a real impact on the world and make life easier and more advanced. If you're working on something interesting in this space, or just want to talk ideas, feel free to reach out; I'd love to connect and collaborate.
+I'm always up for a conversation on building intelligent systems that bridge hardware with AI to make a real impact on the world and make life easier. If you're working on something interesting in this space, or just want to talk ideas, feel free to reach out; I'd love to connect and collaborate.
 
 <h3 align="left">
   <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff"/></a>
