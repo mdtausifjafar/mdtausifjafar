@@ -1,11 +1,8 @@
 <h1 align="center">Hi, I'm Md. Tausif Jafar ✨</h1>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" />
-    <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems" alt="Typing SVG" />
-  </picture>
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems#gh-dark-mode-only" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=700&size=22&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=AI+Engineer+with+an+EEE+foundation;Building+AI+systems+to+solve+real-world+problems#gh-light-mode-only" alt="Typing SVG" />
 </p>
 
 <h3 align="center">
