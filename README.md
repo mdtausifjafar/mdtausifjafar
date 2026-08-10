@@ -50,7 +50,7 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=mdtausifjafar&border_radius=0&hide=hours%2Ctrend%2Cavg%2Cactive_day%2Crepos%2Cweek%2Cfollowers)<br/>
+![GitHub Stats Card](https://ghstats.dev/api/card?username=mdtausifjafar&show_ring=false&border_radius=0&hide=hours%2Cweek%2Ctrend%2Cavg%2Cactive_day%2Cfollowers%2Crepos%2Cgrade)<br/>
 ![Top Languages](https://ghstats.dev/api/langs?username=mdtausifjafar&layout=vertical_list)
 
 
