@@ -19,10 +19,10 @@
 
 ## 📝 About Me
 
-- EEE graduate who transitioned into AI, bringing a hardware-aware perspective to how I build, deploy, and think about intelligent systems.
-- Building projects across machine learning, deep learning, computer vision, and AI agents, covering the full pipeline from data to deployment.
-- Currently working as a Tech Support (AI & Prompt Engineer), designing and refining AI prompts and building tools that connect AI with IoT.
-- Always exploring new techniques and tools, interested in combining electrical engineering with AI to build something innovative.
+- Electrical and Electronic Engineering foundation combined with AI and Machine Learning expertise, bringing an engineering perspective to designing and building intelligent systems.
+- Building projects across machine learning, deep learning, computer vision, NLP, generative AI, LLMs, RAG, and AI agents, with a focus on practical, real-world applications.
+- Currently building tools that connect artificial intelligence (AI) with the Internet of Things (IoT) to solve industrial challenges and improve operations.
+- Always exploring modern techniques and tools, with an interest in combining EEE with AI to solve real problems and make a meaningful impact on people's lives.
 
 
 ## 🧩 Tech Stack
@@ -56,7 +56,7 @@
 
 ## 📫 Let's Connect
 
-I'm always up for a conversation on building intelligent systems that bridge hardware with AI to make a real impact on the world and make life easier. If you're working on something interesting in this space, or just want to talk ideas, feel free to reach out; I'd love to connect and collaborate.
+I'm always up for a conversation on building intelligent systems that bridge hardware with AI to make a real impact on the world and make life easier. If you're working on something interesting in this space, or just want to talk ideas, feel free to reach out; I'd be glad to connect and collaborate.
 
 <h3 align="left">
   <a href="https://linkedin.com/in/mdtausifjafar"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=fff"/></a>
