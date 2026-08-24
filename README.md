@@ -19,7 +19,7 @@
 
 ## 📝 About Me
 
-- Electrical and Electronic Engineering foundation combined with AI and Machine Learning expertise, bringing an engineering perspective to designing and building intelligent systems.
+- Electrical and Electronic Engineering foundation combined with AI and ML expertise, bringing an engineering perspective to designing and building intelligent systems.
 - Building projects across machine learning, deep learning, computer vision, NLP, generative AI, LLMs, RAG, and AI agents, with a focus on practical, real-world applications.
 - Currently building tools that connect artificial intelligence (AI) with the Internet of Things (IoT) to solve industrial challenges and improve operations.
 - Always exploring modern techniques and tools, with an interest in combining EEE with AI to solve real problems and make a meaningful impact on people's lives.
