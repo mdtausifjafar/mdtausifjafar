@@ -50,8 +50,17 @@
 
 ## 📊 GitHub Stats
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=mdtausifjafar&show_ring=false&border_radius=0&hide=hours%2Cweek%2Ctrend%2Cavg%2Cactive_day%2Cfollowers%2Crepos%2Cgrade)<br/>
-![Top Languages](https://ghstats.dev/api/langs?username=mdtausifjafar&layout=vertical_list)
+<!-- GitHub Stats: Light Mode -->
+![GitHub Stats - Light](https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=F6F8FA&card_width=320&line_height=20&theme=light_github#gh-light-mode-only)
+
+<!-- GitHub Stats: Dark Mode -->
+![GitHub Stats - Dark](https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=161B22&card_width=320&line_height=20&theme=dark_github#gh-dark-mode-only)
+
+<!-- Top Languages: Light Mode -->
+![Top Languages - Light](https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=F6F8FA&theme=light_github#gh-light-mode-only)
+
+<!-- Top Languages: Dark Mode -->
+![Top Languages - Dark](https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=161B22&theme=dark_github#gh-dark-mode-only)
 
 
 ## 📫 Let's Connect
