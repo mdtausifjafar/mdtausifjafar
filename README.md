@@ -50,17 +50,21 @@
 
 ## 📊 GitHub Stats
 
-<!-- GitHub Stats: Light Mode -->
-![GitHub Stats - Light](https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=F6F8FA&card_width=320&line_height=20&theme=light_github#gh-light-mode-only)
+<!-- GitHub Stats -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=161B22&card_width=320&line_height=30&theme=dark_github">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=F6F8FA&card_width=320&line_height=30&theme=light_github">
+  <img alt="GitHub Stats" width="320" src="https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=F6F8FA&card_width=320&line_height=30&theme=light_github">
+</picture>
 
-<!-- GitHub Stats: Dark Mode -->
-![GitHub Stats - Dark](https://github-stats-extended.vercel.app/api?username=mdtausifjafar&show_icons=true&hide_rank=true&border_radius=8&border_color=00000000&bg_color=161B22&card_width=320&line_height=20&theme=dark_github#gh-dark-mode-only)
+<br>
 
-<!-- Top Languages: Light Mode -->
-![Top Languages - Light](https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=F6F8FA&theme=light_github#gh-light-mode-only)
-
-<!-- Top Languages: Dark Mode -->
-![Top Languages - Dark](https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=161B22&theme=dark_github#gh-dark-mode-only)
+<!-- Top Languages -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=161B22&theme=dark_github">
+  <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=F6F8FA&theme=light_github">
+  <img alt="Top Languages" width="320" height="300" src="https://github-stats-extended.vercel.app/api/top-langs/?username=mdtausifjafar&layout=normal&langs_count=5&card_width=320&border_radius=8&border_color=00000000&bg_color=F6F8FA&theme=light_github">
+</picture>
 
 
 ## 📫 Let's Connect
